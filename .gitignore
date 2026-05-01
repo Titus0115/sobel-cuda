@@ -1,0 +1,33 @@
+# 编译输出
+build/
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# CUDA 相关的中间文件
+*.i
+*.ii
+*.gpu
+*.ptx
+*.cubin
+*.fatbin
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+CTestTestfile.cmake
+
+# 图像结果（如果你想忽略生成的 pgm/png 测试结果，可留可删）
+*.pgm
+*.png
+
+# IDE 文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
